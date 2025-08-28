@@ -17,12 +17,12 @@
 
     </div>
     <nav>
-      <button onclick="mostrarAba('abrigos')" class="active">Abrigos</button>
-      <button onclick="mostrarAba('cadastro')">Cadastro de Ajuda</button>
-      <button onclick="mostrarAba('informacoes')">Informações</button>
-      <button onclick="mostrarAba('links')">Links Oficiais</button>
-      <button onclick="mostrarAba('emergencia')">Emergência</button>
-      <button onclick="mostrarAba('colabore')">Colabore</button>
+      <button onclick="mostrarAba("abrigos")" class="active">Abrigos</button>
+      <button onclick="mostrarAba("cadastro")">Cadastro de Ajuda</button>
+      <button onclick="mostrarAba("informacoes")">Informações</button>
+      <button onclick="mostrarAba("links")">Links Oficiais</button>
+      <button onclick="mostrarAba("emergencia")">Emergência</button>
+      <button onclick="mostrarAba("colabore")">Colabore</button>
 
     </nav>
   </header>
@@ -162,7 +162,7 @@
   <p>Se você ou alguém próximo está em risco imediato, use uma das opções abaixo:</p>
 
   <button onclick="abrirAjudaRapida()"> Preciso de ajuda AGORA</button>
-  <button onclick="mostrarAba('cadastro')"> Cadastrar para receber ajuda</button>
+  <button onclick="mostrarAba("cadastro")"> Cadastrar para receber ajuda</button>
 
 
   <div id="ajudaRapida" style="display:none; margin-top: 20px; background: #f9f9f9; padding: 15px; border-radius: 8px;">
@@ -192,7 +192,7 @@
   <hr>
 
   <h3> Envie uma Sugestão</h3>
-  <form onsubmit="event.preventDefault(); alert('Sugestão enviada para moderação!');">
+  <form onsubmit="event.preventDefault(); alert("Sugestão enviada para moderação!");">
     <label for="nome">Seu nome:</label><br>
     <input type="text" id="nome" required><br><br>
 
@@ -242,3 +242,5 @@
 
 </body>
 </html>
+
+
