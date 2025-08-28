@@ -115,21 +115,22 @@ h2 {
 }
 
 /* ========= Formulários ========= */
+/* ========= Formulários (ajustado) ========= */
 input[type="text"],
 input[type="number"],
 select,
 textarea {
-  width: 100%;
-  max-width: 500px;
+  width: 100%;           /* sempre ocupa a largura disponível */
+  box-sizing: border-box; /* inclui padding e borda no cálculo */
   padding: 14px 16px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   border-radius: 12px;
-  border: 1.8px solid #b0bec5;
+  border: 1.6px solid #b0bec5;
   font-size: 1rem;
-  transition: border-color 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
   font-family: inherit;
-  color: #2a2a2a;
 }
+
 
 input:focus,
 select:focus,
@@ -466,4 +467,105 @@ nav button.active {
   margin-left: auto;
   margin-right: auto;
   text-align: center;
+}
+
+/* ========= Ajustes extras para responsividade ========= */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  header p {
+    font-size: 0.95rem;
+  }
+
+  .cabecalho {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagem-header {
+    width: 65px;
+    height: 65px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    padding: 8px 5px;
+  }
+
+  nav button {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    min-width: auto;
+  }
+
+  main {
+    padding: 0 12px;
+  }
+
+  .aba {
+    padding: 18px 20px;
+    border-radius: 15px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  select,
+  textarea {
+    max-width: 100%;
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+
+  #mapa {
+    height: 300px;
+  }
+
+  .rodape,
+  .rodape-info {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .rodape-coluna,
+  .rodape-info div {
+    flex: 1 1 100%;
+  }
+
+  .rodape-logos {
+    gap: 20px;
+  }
+
+  .rodape-logos img {
+    height: 55px;
+  }
+}
+
+@media (max-width: 400px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  nav button {
+    font-size: 0.8rem;
+    padding: 6px 8px;
+  }
+
+  .aba {
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  #mapa {
+    height: 250px;
+  }
 }
